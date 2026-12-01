@@ -52,7 +52,7 @@ function credit(what: string, author: string, url: string, source: string, [lice
 export const credits: Credit[] = [
   credit("Retrato / Portrait", "Authentic Stock", "https://stocksnap.io/photo/beauty-skincare-LRSAT4NCLS", "StockSnap", CC0),
   credit("Piel / Skin", "Montavius Howard (TongCreator)", "https://commons.wikimedia.org/wiki/File:Human_skin_close-up.jpg", "Wikimedia Commons", CC0),
-  credit("Valle de Medellín / Medellín valley", "CONOCER (Wikivoyage)", "https://commons.wikimedia.org/wiki/File:Valley_of_Medell%C3%ADn-_skyline.jpg", "Wikimedia Commons", PD),
+  credit("Vista de la ciudad / City view", "CONOCER (Wikivoyage)", "https://commons.wikimedia.org/wiki/File:Valley_of_Medell%C3%ADn-_skyline.jpg", "Wikimedia Commons", PD),
   credit("Sala de tratamiento / Treatment room", "TheExG", "https://commons.wikimedia.org/wiki/File:A_medspa_in_Los_Angeles,_California.jpg", "Wikimedia Commons", SA4),
   credit("Cirujano / Surgeon", "BalikianFacialPlasticSurgery", "https://commons.wikimedia.org/wiki/File:Facial_plastic_surgeon_wearing_surgical_loupes_and_headlight_during_an_operating_room_procedure.jpg", "Wikimedia Commons", BY4),
   credit("Quirófano / Operating room", "Dr. Jayesh Amin", "https://commons.wikimedia.org/wiki/File:Laparoscopic_operating_theatre.jpg", "Wikimedia Commons", SA3),

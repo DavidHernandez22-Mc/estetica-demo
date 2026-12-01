@@ -21,7 +21,7 @@ export type Procedure = {
   copMax: number;
   zones: Zone[];
   goals: Goal[];
-  /** Recommended stay in Medellín for visitors, in days. */
+  /** Recommended stay in Bogotá for visitors, in days. */
   stay: [number, number];
   timeline: Milestone[];
 };

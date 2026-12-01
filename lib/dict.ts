@@ -3,10 +3,10 @@ import { PRIVACY_URL, type Lang } from "./site";
 
 const es = {
   meta: {
-    title: "Lumen Clínica Estética · Medicina estética y cirugía plástica en Medellín",
+    title: "Lumen Clínica Estética · Medicina estética y cirugía plástica en Bogotá",
     description:
-      "Medicina estética y cirugía plástica en El Poblado, Medellín. Precios de referencia en COP y USD, planificador de viaje para pacientes internacionales y valoración virtual. Sitio de demostración.",
-    ogAlt: "Lumen Clínica Estética, Medellín",
+      "Medicina estética y cirugía plástica en Usaquén, Bogotá. Precios de referencia en COP y USD, planificador de viaje para pacientes internacionales y valoración virtual. Sitio de demostración.",
+    ogAlt: "Lumen Clínica Estética, Bogotá",
   },
   demo: {
     text: "Sitio de demostración diseñado por David",
@@ -34,15 +34,15 @@ const es = {
   },
   hero: {
     title: "Lo que eres, con mejor luz.",
-    kicker: "Medicina estética y cirugía plástica en El Poblado, Medellín.",
+    kicker: "Medicina estética y cirugía plástica en Usaquén, Bogotá.",
     lead:
       "Te decimos qué puede hacer cada procedimiento, qué no puede hacer y cuánto cuesta, antes de que decidas nada.",
     plan: "Arma tu plan",
     virtual: "Valoración virtual",
     cap1: "Retrato ilustrativo de banco libre. No es paciente.",
-    cap2: "El valle de Aburrá visto desde El Poblado",
+    cap2: "La ciudad, con las montañas al fondo",
     alt1: "Retrato de una mujer de rostro sereno con gotas de sérum en la mejilla, sobre un fondo color arena",
-    alt2: "Vista del valle de Medellín con edificios de El Poblado y montañas al fondo",
+    alt2: "Vista panorámica de una ciudad con edificios altos y montañas al fondo",
     alt3: "Primer plano de la textura natural de la piel",
     note: "Atención en español e inglés · Solo mayores de 18 años",
   },
@@ -121,7 +121,7 @@ const es = {
   travel: {
     title: "Planea tu viaje",
     lead:
-      "Si vienes de Estados Unidos, Canadá o Europa, elige el procedimiento y te mostramos cuántos días suele recomendarse quedarse en Medellín y cómo se reparten.",
+      "Si vienes de Estados Unidos, Canadá o Europa, elige el procedimiento y te mostramos cuántos días suele recomendarse quedarse en Bogotá y cómo se reparten.",
     choose: "Procedimiento",
     stay: (a: number, b: number) => `Quédate entre ${a} y ${b} días`,
     stayNote:
@@ -132,7 +132,7 @@ const es = {
     timeline: "Línea de tiempo",
     includesTitle: "Qué incluye el acompañamiento",
     includes: [
-      ["Traslados", "Aeropuerto José María Córdova, alojamiento y clínica, en carro privado."],
+      ["Traslados", "Aeropuerto El Dorado, alojamiento y clínica, en carro privado."],
       ["Enfermera de seguimiento", "Visitas en tu alojamiento los días después del procedimiento."],
       ["Intérprete", "Inglés en todas las citas. Otros idiomas, con aviso previo."],
       ["Controles a distancia", "Videollamadas con tu médico cuando ya estés en casa."],
@@ -150,8 +150,8 @@ const es = {
     msgMonth: "Llegada tentativa",
     days: "días",
     pending: "Por definir",
-    bandCap: "Aeropuerto Internacional José María Córdova, donde empieza el viaje a Medellín.",
-    bandAlt: "Terminal y torre de control del aeropuerto José María Córdova bajo un cielo despejado",
+    bandCap: "El viaje empieza al aterrizar: te esperamos en el aeropuerto.",
+    bandAlt: "Terminal y torre de control de un aeropuerto bajo un cielo despejado",
   },
   team: {
     title: "Quién te atiende",
@@ -204,7 +204,7 @@ const es = {
         quote:
           "Tenía miedo de quedar congelada. La doctora me explicó dosis y tiempos, y me dijo que menos era mejor. A los quince días me revisó otra vez.",
         who: "Mariana",
-        place: "Medellín, Colombia",
+        place: "Bogotá, Colombia",
         proc: "Toxina botulínica",
       },
       {
@@ -256,7 +256,7 @@ const es = {
     title: "Preguntas frecuentes",
     items: [
       {
-        q: "¿Cuántos días debo quedarme en Medellín?",
+        q: "¿Cuántos días debo quedarme en Bogotá?",
         a: "Depende del procedimiento: de 2 a 5 días para tratamientos no quirúrgicos y de 8 a 21 días para cirugía. El planificador de viaje te da el rango habitual, y tu cirujano confirma la fecha de alta para volar después de verte.",
       },
       {
@@ -295,11 +295,11 @@ const es = {
     question: "¿Por dónde empezamos?",
     virtual: "Hacer la valoración virtual",
     wa: "Escribir por WhatsApp",
-    city: "El Poblado, Medellín · Respuesta en horario laboral, hora de Colombia",
+    city: "Usaquén, Bogotá · Respuesta en horario laboral, hora de Colombia",
     alt: "Pasillo claro de una clínica con puertas de consultorio",
   },
   footer: {
-    place: ["Lumen Clínica Estética", "El Poblado, Medellín", "Antioquia, Colombia"],
+    place: ["Lumen Clínica Estética", "Usaquén, Bogotá", "Bogotá D.C., Colombia"],
     hoursTitle: "Horario",
     hours: ["Lunes a viernes, 8:00–18:00", "Sábados, 9:00–13:00"],
     navTitle: "En esta página",
@@ -337,10 +337,10 @@ export type Dict = typeof es;
 
 const en: Dict = {
   meta: {
-    title: "Lumen Aesthetic Clinic · Aesthetic medicine and plastic surgery in Medellín",
+    title: "Lumen Aesthetic Clinic · Aesthetic medicine and plastic surgery in Bogotá",
     description:
-      "Aesthetic medicine and plastic surgery in El Poblado, Medellín. Reference prices in USD and COP, a trip planner for international patients and a virtual consultation. Demo website.",
-    ogAlt: "Lumen Aesthetic Clinic, Medellín",
+      "Aesthetic medicine and plastic surgery in Usaquén, Bogotá. Reference prices in USD and COP, a trip planner for international patients and a virtual consultation. Demo website.",
+    ogAlt: "Lumen Aesthetic Clinic, Bogotá",
   },
   demo: {
     text: "Demo site designed by David",
@@ -368,15 +368,15 @@ const en: Dict = {
   },
   hero: {
     title: "You, in a better light.",
-    kicker: "Aesthetic medicine and plastic surgery in El Poblado, Medellín.",
+    kicker: "Aesthetic medicine and plastic surgery in Usaquén, Bogotá.",
     lead:
       "We tell you what each procedure can do, what it can’t, and what it costs — before you decide anything.",
     plan: "Build your plan",
     virtual: "Virtual consultation",
     cap1: "Illustrative stock portrait. Not a patient.",
-    cap2: "The Aburrá Valley seen from El Poblado",
+    cap2: "The city, with the mountains behind",
     alt1: "Portrait of a calm woman with drops of serum on her cheek, against a sand-coloured background",
-    alt2: "View over the Medellín valley with El Poblado buildings and mountains behind",
+    alt2: "Panoramic view of a city with tall buildings and mountains behind",
     alt3: "Close-up of the natural texture of skin",
     note: "Care in English and Spanish · Adults 18+ only",
   },
@@ -455,7 +455,7 @@ const en: Dict = {
   travel: {
     title: "Plan your trip",
     lead:
-      "Coming from the US, Canada or Europe? Choose a procedure and see how long people usually stay in Medellín, and how those days unfold.",
+      "Coming from the US, Canada or Europe? Choose a procedure and see how long people usually stay in Bogotá, and how those days unfold.",
     choose: "Procedure",
     stay: (a: number, b: number) => `Plan to stay ${a} to ${b} days`,
     stayNote: "That’s the usual range. Your surgeon confirms when you’re cleared to fly after seeing you.",
@@ -465,7 +465,7 @@ const en: Dict = {
     timeline: "Timeline",
     includesTitle: "What our patient support includes",
     includes: [
-      ["Private transfers", "Between José María Córdova airport, your accommodation and the clinic."],
+      ["Private transfers", "Between El Dorado airport, your accommodation and the clinic."],
       ["Follow-up nurse", "Visits where you’re staying in the days after your procedure."],
       ["Interpreter", "English at every appointment. Other languages with advance notice."],
       ["Remote check-ins", "Video calls with your doctor once you’re back home."],
@@ -483,8 +483,8 @@ const en: Dict = {
     msgMonth: "Tentative arrival",
     days: "days",
     pending: "To be decided",
-    bandCap: "José María Córdova International Airport, where the trip to Medellín begins.",
-    bandAlt: "Terminal and control tower at José María Córdova airport under a clear sky",
+    bandCap: "The trip begins when you land: we meet you at the airport.",
+    bandAlt: "Airport terminal and control tower under a clear sky",
   },
   team: {
     title: "Your care team",
@@ -537,7 +537,7 @@ const en: Dict = {
         quote:
           "I was scared of looking frozen. My doctor walked me through doses and timing and said less was more. She checked on me again two weeks later.",
         who: "Mariana",
-        place: "Medellín, Colombia",
+        place: "Bogotá, Colombia",
         proc: "Botulinum toxin",
       },
       {
@@ -589,7 +589,7 @@ const en: Dict = {
     title: "Questions people ask",
     items: [
       {
-        q: "How long should I stay in Medellín?",
+        q: "How long should I stay in Bogotá?",
         a: "It depends on the procedure: 2 to 5 days for non-surgical treatments, 8 to 21 days for surgery. The trip planner shows the usual range, and your surgeon confirms when you’re cleared to fly after examining you.",
       },
       {
@@ -627,11 +627,11 @@ const en: Dict = {
     question: "Where shall we start?",
     virtual: "Start the virtual consultation",
     wa: "Message us on WhatsApp",
-    city: "El Poblado, Medellín · Replies during business hours, Colombia time",
+    city: "Usaquén, Bogotá · Replies during business hours, Colombia time",
     alt: "Bright clinic corridor with consulting-room doors",
   },
   footer: {
-    place: ["Lumen Aesthetic Clinic", "El Poblado, Medellín", "Antioquia, Colombia"],
+    place: ["Lumen Aesthetic Clinic", "Usaquén, Bogotá", "Bogotá D.C., Colombia"],
     hoursTitle: "Hours",
     hours: ["Monday to Friday, 8 am–6 pm", "Saturday, 9 am–1 pm"],
     navTitle: "On this page",
